@@ -1,1 +1,1 @@
-Welcome to the algoritmos wiki!
+Página de material de apoio da disciplina de Algoritmos Computacionais.
